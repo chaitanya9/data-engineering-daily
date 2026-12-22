@@ -1,4 +1,0 @@
-order_id,customer_id,status,amount,updated_at
-1,101,placed,50.00,2026-12-19 10:00:00
-2,102,placed,75.50,2026-12-19 11:00:00
-3,103,shipped,20.00,2026-12-19 12:00:00
