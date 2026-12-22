@@ -1,0 +1,10 @@
+event_id,event_time,event_type,user_id
+e1,2026-12-21 09:02,click,u1
+e2,2026-12-21 09:15,purchase,u2
+e3,2026-12-21 09:08,click,u3
+e4,2026-12-21 10:05,click,u1
+e5,2026-12-21 09:58,purchase,u4
+e6,2026-12-21 10:20,purchase,u5
+e6,2026-12-21 10:20,purchase,u5
+e7,2026-12-21 09:30,click,u6
+e8,2026-12-21 10:25,click,u7
