@@ -1,4 +1,6 @@
 Small data engineering projects and notes. SQL, Spark, dbt, Kafka, Airflow and lakehouse practice.
 
-- 2026-12-18 — [SQL merge upsert](2026-12-18-sql-merge-upsert/)
-
+- [SQL merge upsert](sql-merge-upsert)
+- [SCD type 2 dimension](scd-type2-dimension)
+- [dbt incremental tests](dbt-incremental-tests)
+- [Streaming watermark and late events](streaming-watermark-late-events)
