@@ -1,0 +1,1 @@
+{"amount":{"nullable":true,"type":"double"},"customer_id":{"nullable":false,"type":"int"},"order_id":{"nullable":false,"type":"long"},"status":{"nullable":true,"type":"string"}}
